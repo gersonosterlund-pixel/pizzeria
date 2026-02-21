@@ -1,0 +1,101 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #fffbef;
+    margin: 0;
+    padding-bottom: 50px;
+    text-align: center;
+}
+
+header {
+    background-color: #008c45;
+    color: white;
+    padding: 20px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin-top: 0px;
+    margin-bottom: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+table {
+    margin: 0 auto;
+    width: 80%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+th {
+    background-color: #cd212a;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+form {
+    background-color: white;
+    width: 300px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 2px solid green;
+    border-radius: 10px;
+}
+
+input,
+select {
+    width: 90%;
+    padding: 8px;
+    margin-bottom: 15px;
+    margin-top: 5px;
+}
+
+select {
+    width: 97%;
+}
+
+.imagen-principal {
+    border-radius: 15px;
+}
+
+.boton-pedir {
+    background-color: #cd212a;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    width: 97%;
+    border-radius: 5px;
+}
+
+.boton-pedir:hover {
+    background-color: #a11b22;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    margin-top: 40px;
+    margin-bottom: -50px;
+}

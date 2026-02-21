@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzeria Luigui</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.2.3/css/flag-icons.min.css">
+    <link rel="stylesheet" href="./asssets/css/estilos.css">
+
+</head>
+<body>
+    <header>
+        <h1><span class="fi fi-it"></span> Pizzería Luigui <span class="fi fi-it"></span></h1>
+        <nav>
+            <ul>
+                <li><a href="#historia">historia</a> </li>
+                <li><a href="#menu">menu</a> </li>
+                <li><a href="#haz-tu-pedido">haz tu pedido</a> </li>
+            </ul>
+        </nav>
+    </header>
+    <div id="historia">
+        <h2>🍕Nuestra pasión</h2>
+        <p>Desde 1950 traemos el sabor de Nápoles a tu mesa. Usamos masa madre y hornos de leña.</p>
+        <img src="asssets/img/pizza.png" alt="no se encontro imagen" width="300" height="200" class="imagen-principal">
+        <hr>
+    </div>
+    <div id="menu">
+        <h2>Nuestro Menu</h2>
+        <p>Las mejores combinaciones de la casa</p>
+        <table border="1" class="tabla-menu">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Ingredientes</th>
+                    <th>Precio</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Margarita</td>
+                    <td>Tomate, Mozzarella, Albahaca</td>
+                    <td>$6000</td>
+                </tr>
+                <tr>
+                    <td>Pepperoni</td>
+                    <td>Doble Queso, Pepperoni Americano</td>
+                    <td>$7500</td>
+                </tr>
+                <tr>
+                    <td>La Luigi</td>
+                    <td>Prosciutto, Rúcula, Parmesano</td>
+                    <td>$8900</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <hr>
+    <div id="haz-tu-pedido">
+        <h2>🛵 ¡Pide ahora!</h2>
+        <form>
+            <label for="nombre">Tu Nombre:</label>
+            <input type="text" placeholder="ej: super mario bros">
+            <label for="telefono">telefono:</label>
+            <input type="tel" placeholder="ej:+569">
+            <label for="Elige tu Pizza:">Elige tu Pizza:</label>
+
+            <select name="sabor" id="sabor">
+                <option value="margarita">Margarita $6000</option>
+                <option value="peperoni">peperoni $7500</option>
+                <option value="luigui">luigui 8900</option>
+            </select>
+
+            <label for="Cantidad:">Cantidad:</label>
+            <input type="number" id="Cantidad" min="1" max="10" value="1">
+
+            <button type="submit" class="boton-pedir">enviar pedido</button>
+        </form>
+    </div>
+    <footer>
+        <p>Avenida Italia 1234, Santiago - Tel: 22 333 4444</p>
+        <p>© 2026 Pizzería Luigi - El verdadero sabor.</p>
+        <p>desarrollado con 🧡 por dragonlord.cl</p>
+    </footer>
+</body>
+
+
+</html>
